@@ -1,19 +1,19 @@
 {
-  "name": "twitterautoreloadscript",
+  "name": "twittercustomstyle",
   "version": "1.0.0",
-  "description": "Twitterの公式のホーム画面で自動更新モドキを行うスクリプト",
-  "main": "TwitterAutoReload.user.js",
+  "description": "Twitterの公式のホーム画面にカスタムCSSを適用するためのユーザースクリプト",
+  "main": "TwitterCustomStyle.user.js",
   "scripts": {},
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/natsuyasai/TwitterAutoReloadScript.git"
+    "url": "git+https://github.com/natsuyasai/TwitterCustomStyle.git"
   },
   "author": "natsuyasai",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/natsuyasai/TwitterAutoReloadScript/issues"
+    "url": "https://github.com/natsuyasai/TwitterCustomStyle/issues"
   },
-  "homepage": "https://github.com/natsuyasai/TwitterAutoReloadScript#readme",
+  "homepage": "https://github.com/natsuyasai/TwitterCustomStyle#readme",
   "devDependencies": {
     "eslint": "^9.39.1",
     "eslint-config-google": "^0.14.0",
